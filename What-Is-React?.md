@@ -1,0 +1,1 @@
+React (sometimes called React.js or ReactJS) is a JavaScript library for building a fast and interactive user interface.  It was originated at Facebook in 2011 and allow developers to create sizeable web applications or complex UIs by integrating a small and isolated snippet of code.
