@@ -1,12 +1,12 @@
-Welcome to the React Tutorial From Scratch: A Step-by-Step Guide (2021)
+## Welcome to the React Tutorial From Scratch: A Step-by-Step Guide (2021)
 
-This will be the Final Project
+### This will be the Final Project
 ![Final Project](https://ibaslogic.com/a04023263939b5d0bfb5f32c0fce4598/react-todo-app_700.gif)
 
-[To-do-list-original-project](https://github.com/Ibaslogic/react-todo-project)
+[Github-original-project](https://github.com/Ibaslogic/react-todo-project)
 
 
-Here is a quick overview of what you’ll learn in this part
+### Here is a quick overview of what you’ll learn in this part
 
 * What Is React?
 * Thinking in React Component
