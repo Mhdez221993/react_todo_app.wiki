@@ -1,4 +1,4 @@
-To install and use `create-react-app` CLI, you will need to have Nodejs installed on your computer to have access to its npm (node package manager) tool.
+To install and use `create-react-app` CLI, you will need to have `Nodejs` installed on your computer to have access to its `npm` (node package manager) tool.
 
 ```bash
 DESKTOP-PQ4V1HS:~/development$  npx create-react-app react-todo-app
